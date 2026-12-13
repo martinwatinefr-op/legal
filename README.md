@@ -6,9 +6,8 @@ Tougoudou personal finance app, served by GitHub Pages from `main`.
 - `en/privacy.html`, `fr/privacy.html`: privacy policy
 - `en/delete-account.html`, `fr/delete-account.html`: delete your account (Google Play requirement)
 
-Placeholders:
+Identity:
 
-- `[FILL: ...]`: legal details Martin fills in (full name). NIF and address are added once Martin registers as autónomo.
-  They are highlighted in yellow on the live pages until filled.
+- The developer is shown as "Martin W." with a contact email. Once Martin registers as autónomo, Spanish law (LSSI) requires his full name, NIF and address here.
 
 The app repository is private; this repository holds only these pages.
