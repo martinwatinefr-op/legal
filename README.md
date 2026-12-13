@@ -8,7 +8,7 @@ Tougoudou personal finance app, served by GitHub Pages from `main`.
 
 Placeholders:
 
-- `[FILL: ...]`: legal details Martin fills in (name, NIF, address).
+- `[FILL: ...]`: legal details Martin fills in (full name). NIF and address are added once Martin registers as autónomo.
   They are highlighted in yellow on the live pages until filled.
 
 The app repository is private; this repository holds only these pages.
