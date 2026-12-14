@@ -4,6 +4,7 @@ Public privacy policy and account deletion pages (English and French) for the
 Tougoudou personal finance app, served by GitHub Pages from `main`.
 
 - `en/privacy.html`, `fr/privacy.html`: privacy policy
+- `en/terms.html`, `fr/terms.html`: terms of use
 - `en/delete-account.html`, `fr/delete-account.html`: delete your account (Google Play requirement)
 
 Identity:
