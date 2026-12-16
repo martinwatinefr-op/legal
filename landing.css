@@ -1,0 +1,19 @@
+/* Landing page only; legal pages use style.css alone. */
+:root { --brand: #0e5c4a; --brand-ink: #fff; --tint: #eef6f2; }
+@media (prefers-color-scheme: dark) { :root { --tint: #1b2421; } }
+main.landing { max-width: 960px; }
+.hero { display: flex; gap: 16px; align-items: center; margin: 12px 0 8px; }
+.hero img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+.hero h1 { margin: 0; font-size: 2rem; }
+.lead { font-size: 1.2rem; line-height: 1.45; margin: 12px 0 20px; }
+.cta { background: var(--tint); border-left: 4px solid var(--brand); border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 20px 0; }
+.cta p { margin: 4px 0; }
+.button { display: inline-block; background: var(--brand); color: var(--brand-ink); text-decoration: none; font-weight: 600; padding: 10px 18px; border-radius: 24px; min-height: 44px; margin-top: 6px; }
+.button:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.shots { display: flex; gap: 12px; overflow-x: auto; padding: 4px 0 12px; margin: 16px 0; scroll-snap-type: x mandatory; }
+.shots figure { margin: 0; flex: 0 0 200px; scroll-snap-align: start; }
+.shots img { width: 200px; height: auto; aspect-ratio: 9 / 16; border-radius: 12px; border: 1px solid var(--line); display: block; }
+.shots figcaption { font-size: .85rem; color: var(--mute); margin-top: 4px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 24px; }
+.features h2 { margin-top: 20px; }
+.features ul { padding-left: 20px; margin: 0; }
