@@ -1,8 +1,9 @@
 # Legal pages
 
-Public privacy policy and account deletion pages (English and French) for the
+Landing page, public privacy policy and account deletion pages (English and French) for the
 Tougoudou personal finance app, served by GitHub Pages from `main`.
 
+- `index.html` (English), `fr/index.html` (French): landing page; styles in `landing.css`, images in `img/` (screenshots resized from the app repo's `store-listing/screenshots`, invented demo data)
 - `en/privacy.html`, `fr/privacy.html`: privacy policy
 - `en/terms.html`, `fr/terms.html`: terms of use
 - `en/delete-account.html`, `fr/delete-account.html`: delete your account (Google Play requirement)
