@@ -47,13 +47,21 @@
 <p>If you use the in-app feedback button, we receive your note, a screenshot of the current screen with the areas you blacked out hidden, the screen name, the app version and basic device info (platform, OS version, language, screen size). It is stored as a private issue on GitHub and deleted once the issue is solved, or automatically when you delete your account.</p>
 
 <h2>AI assistant (preview)</h2>
-<p>Tougoudou has an optional "Assistant (preview)". It runs an open AI model (Google Gemma 4, Apache 2.0 licence) entirely on your phone. Your prompts, its answers, the financial data it reads and any photos or screenshots you give it are processed only on your phone. They are not sent to us or to any third party, not stored by the assistant, and never included in crash reports or passed to the advertising SDK.</p>
+<p>Tougoudou has an optional "Assistant (preview)". It runs an open AI model (Google Gemma 4, Apache 2.0 licence) entirely on your phone. Your prompts, its answers, the financial data it reads and any photos or screenshots you give it are processed only on your phone. They are not sent to us or to any third party, photos and voice recordings are not stored (only the text of your conversations is kept on your phone, see below), and none of it is ever included in crash reports or passed to the advertising SDK.</p>
 <ul>
 <li><strong>Model download:</strong> to use the assistant you download the model once (about 2.6 GB, or 3.7 GB for the optional larger model). The download comes from Hugging Face (huggingface.co, Hugging Face, Inc., United States), which hosts the public model file. Like any web server, it receives your phone's IP address and standard request data for that download, so this request goes outside the EU. Nothing else is sent, and the download is not linked to your account.</li>
 <li><strong>What the assistant can read:</strong> the categories, budgets, spending totals, uncategorized transaction labels and accounts in the app.</li>
 <li><strong>What it can suggest:</strong> changes to categories, budgets and rules, and new accounts read from photos or screenshots of banking apps. Nothing changes until you apply the suggestions, and an applied batch can be undone.</li>
 <li><strong>Transparency:</strong> the app tells you that you are interacting with an AI, and its answers can be wrong.</li>
 <li><strong>Delete the model:</strong> at any time, by clearing the app's storage or uninstalling the app.</li>
+</ul>
+
+<h2>Microphone, photos and saved conversations</h2>
+<p>These features are optional and work on your phone only. Nothing they handle is sent to us, synced to our servers, included in crash reports or passed to the advertising SDK.</p>
+<ul>
+<li><strong>Voice input (microphone):</strong> you can speak a message to the assistant instead of typing it. Android asks for microphone permission the first time you use it, and you can refuse or withdraw it in your phone's settings; the app works without it. The app records only after you tap the microphone button, and stops when you tap stop or after 30 seconds. The recording is kept in a temporary file, turned into text by the assistant on your phone, and deleted right after.</li>
+<li><strong>Saved conversations:</strong> the text of your conversations with the assistant (your messages, its answers and a short summary of its suggestions) is kept so you can come back to it: the current conversation and your last 20. It is stored in the app's encrypted storage on your phone, never synced, and erased when you sign out or delete your account. Photos, voice recordings and files are never saved, only a note such as "[3 screenshots]".</li>
+<li><strong>Add accounts from a photo:</strong> on the Wealth and Accounts screens and when you update a balance, you can pick a screenshot of a banking app. The text in it is read on your phone by a text-recognition component built into the app, then the temporary copy of the image is deleted. The screenshot and the text read from it are not sent to us.</li>
 </ul>
 
 <h2>How long we keep it</h2>
@@ -63,6 +71,7 @@
 <li>Feedback: until the issue is solved, or until you delete your account.</li>
 <li>Support emails: deleted once your question is answered.</li>
 <li>AI model: stays on your phone until you clear the app's storage or uninstall the app. We keep nothing from your use of the assistant.</li>
+<li>Saved assistant conversations: on your phone only, the current one and the last 20, until you sign out, delete your account or uninstall the app. Voice recordings and photos: deleted as soon as they have been read.</li>
 </ul>
 
 <h2>Your rights</h2>

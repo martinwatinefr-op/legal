@@ -47,13 +47,21 @@
 <p>Si vous utilisez le bouton de retour dans l'application, nous recevons votre message, une capture de l'écran en cours avec les zones que vous avez masquées en noir, le nom de l'écran, la version de l'app et des infos de base sur l'appareil (plateforme, version du système, langue, taille d'écran). Ils sont stockés dans un ticket privé sur GitHub et supprimés une fois le problème résolu, ou automatiquement à la suppression de votre compte.</p>
 
 <h2>Assistant IA (préversion)</h2>
-<p>Tougoudou propose un « Assistant (préversion) » facultatif. Il fait tourner un modèle d'IA ouvert (Google Gemma 4, licence Apache 2.0) entièrement sur votre téléphone. Vos questions, ses réponses, les données financières qu'il lit et les photos ou captures d'écran que vous lui donnez sont traitées uniquement sur votre téléphone. Elles ne sont envoyées ni à nous ni à un tiers, ne sont pas conservées par l'assistant, et ne figurent jamais dans les rapports de plantage ni ne sont transmises au SDK publicitaire.</p>
+<p>Tougoudou propose un « Assistant (préversion) » facultatif. Il fait tourner un modèle d'IA ouvert (Google Gemma 4, licence Apache 2.0) entièrement sur votre téléphone. Vos questions, ses réponses, les données financières qu'il lit et les photos ou captures d'écran que vous lui donnez sont traitées uniquement sur votre téléphone. Elles ne sont envoyées ni à nous ni à un tiers, les photos et enregistrements vocaux ne sont pas conservés (seul le texte de vos conversations est gardé sur votre téléphone, voir plus bas), et rien de tout cela ne figure jamais dans les rapports de plantage ni n'est transmis au SDK publicitaire.</p>
 <ul>
 <li><strong>Téléchargement du modèle :</strong> pour utiliser l'assistant, vous téléchargez le modèle une seule fois (environ 2,6 Go, ou 3,7 Go pour le modèle plus grand, facultatif). Le téléchargement provient de Hugging Face (huggingface.co, Hugging Face, Inc., États-Unis), qui héberge le fichier public du modèle. Comme tout serveur web, il reçoit l'adresse IP de votre téléphone et les données habituelles de la requête pour ce téléchargement : cette requête sort donc de l'UE. Rien d'autre n'est envoyé, et le téléchargement n'est pas lié à votre compte.</li>
 <li><strong>Ce que l'assistant peut lire :</strong> les catégories, budgets, totaux de dépenses, libellés des opérations non catégorisées et comptes de l'application.</li>
 <li><strong>Ce qu'il peut suggérer :</strong> des changements de catégories, de budgets et de règles, et de nouveaux comptes lus à partir de photos ou de captures d'écran d'applications bancaires. Rien ne change tant que vous n'appliquez pas les suggestions, et un lot appliqué peut être annulé.</li>
 <li><strong>Transparence :</strong> l'application vous indique que vous échangez avec une IA, et ses réponses peuvent être fausses.</li>
 <li><strong>Supprimer le modèle :</strong> à tout moment, en effaçant le stockage de l'application ou en la désinstallant.</li>
+</ul>
+
+<h2>Micro, photos et conversations enregistrées</h2>
+<p>Ces fonctions sont facultatives et fonctionnent uniquement sur votre téléphone. Rien de ce qu'elles traitent ne nous est envoyé, n'est synchronisé sur nos serveurs, inclus dans les rapports de plantage ou transmis au SDK publicitaire.</p>
+<ul>
+<li><strong>Saisie vocale (micro) :</strong> vous pouvez dicter un message à l'assistant au lieu de le taper. Android vous demande l'autorisation d'utiliser le micro la première fois ; vous pouvez la refuser ou la retirer dans les réglages du téléphone, et l'application fonctionne sans. L'application n'enregistre qu'après un appui sur le bouton micro, et s'arrête quand vous appuyez sur stop ou au bout de 30 secondes. L'enregistrement est gardé dans un fichier temporaire, transformé en texte par l'assistant sur votre téléphone, puis supprimé aussitôt.</li>
+<li><strong>Conversations enregistrées :</strong> le texte de vos conversations avec l'assistant (vos messages, ses réponses et un court résumé de ses suggestions) est conservé pour que vous puissiez y revenir : la conversation en cours et les 20 dernières. Il est stocké dans l'espace chiffré de l'application sur votre téléphone, jamais synchronisé, et effacé quand vous vous déconnectez ou supprimez votre compte. Les photos, enregistrements vocaux et fichiers ne sont jamais conservés, seulement une mention comme « [3 captures d'écran] ».</li>
+<li><strong>Ajouter des comptes depuis une photo :</strong> sur les écrans Patrimoine et Comptes, et quand vous mettez à jour un solde, vous pouvez choisir une capture d'écran d'une application bancaire. Le texte qu'elle contient est lu sur votre téléphone par un composant de reconnaissance de texte intégré à l'application, puis la copie temporaire de l'image est supprimée. La capture et le texte lu ne nous sont pas envoyés.</li>
 </ul>
 
 <h2>Combien de temps nous les gardons</h2>
@@ -63,6 +71,7 @@
 <li>Retours : jusqu'à la résolution du problème, ou jusqu'à la suppression de votre compte.</li>
 <li>E-mails d'assistance : supprimés une fois votre question traitée.</li>
 <li>Modèle d'IA : reste sur votre téléphone jusqu'à ce que vous effaciez le stockage de l'application ou la désinstalliez. Nous ne conservons rien de votre usage de l'assistant.</li>
+<li>Conversations enregistrées avec l'assistant : sur votre téléphone uniquement, la conversation en cours et les 20 dernières, jusqu'à votre déconnexion, la suppression de votre compte ou la désinstallation. Enregistrements vocaux et photos : supprimés dès qu'ils ont été lus.</li>
 </ul>
 
 <h2>Vos droits</h2>
